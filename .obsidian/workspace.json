@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "32ffcfbd809e8b19",
+    "type": "split",
+    "children": [
+      {
+        "id": "1a602e245b3a583c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "463d0161dc1276e6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "documents/Readme.md.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Readme.md"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1de28de0a6d18181",
+    "type": "split",
+    "children": [
+      {
+        "id": "11e4d463495e11ef",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d765b1ce5cdb7a88",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byModifiedTimeReverse",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b0961a9dfa7098a9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "4290b410b4201d21",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "6508dcc3513c0747",
+    "type": "split",
+    "children": [
+      {
+        "id": "33bb678ae52a2e8d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "58dc5e74298a8c20",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "60b59bed77871c97",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4ef99031b07f8ad6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "documents/Readme.md.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Readme.md"
+            }
+          },
+          {
+            "id": "8d9c337262d76a8e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "9adbffb5806611c3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "documents/Readme.md.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Readme.md"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "463d0161dc1276e6",
+  "lastOpenFiles": [
+    "documents/TROUBLESHOOTING-common-errors.md.md",
+    "documents/DEV-environment.md.md",
+    "documents/DEV-scripts.md.md",
+    "documents/DEV-local-setup.md.md",
+    "documents/TESTING-test-cases.md.md",
+    "documents/TESTING-unit-tests.md.md",
+    "documents/TESTING-test-strategy.md.md",
+    "documents/STORAGE-data-structure.md.md",
+    "documents/FEATURES-todo-management.md.md",
+    "documents/FEATURES-rbac.md.md",
+    "documents/Readme.md.md",
+    "documents/FEATURES-authentication.md.md",
+    "documents/ARCHITECTURE-request-flow.md.md",
+    "documents/ARCHITECTURE-app-overview.md.md",
+    "documents/Index.md.md",
+    "Welcome.md",
+    "documents/STORAGE-json-storage.md.md",
+    "documents/ARCHITECTURE-folder-structure.md.md",
+    "Untitled",
+    "documents/Untitled",
+    "documents"
+  ]
+}
